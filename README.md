@@ -49,8 +49,8 @@ Display all edge-detected images for comparison.
 
 ## Developed By
 
-- **Name:** ____________________________  
-- **Register No:** ______________________  
+- **Name:** Rajathurai K
+- **Register No:** 212225100036 
 
 ---
 
@@ -75,6 +75,8 @@ Display all edge-detected images for comparison.
 ###  Canny Edge Detector
 - Multi-stage edge detection  
 - Produces clean and thin edges  
+
+![alt text](output-01.png)
 
 ---
 
